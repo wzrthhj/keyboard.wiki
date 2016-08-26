@@ -10,3 +10,14 @@ http://i.stack.imgur.com/oFclS.png
 -------------------------------------
 iPhone (English):	                                               iPad (English):
 iPhone 4&5 portrait: 320 x 216, Landscape: 480 x 162	iPad portrait: 768 x 264, Landscape: 1024 x 352
+
+# copy image into pasteboard
+1. remote download
+NSData *data = [NSData dataWithContentsOfURL:[NSURL URLWithString:@"http://warp.povusers.org/images/test.png"]];
+UIPasteboard *pasteBoard=[UIPasteboard generalPasteboard];
+[pasteBoard setData:data forPasteboardType:@"public.png"];
+
+2. local picture
+UIPasteboard *pasteboard = [UIPasteboard generalPasteboard];
+NSData *imgData = UIImagePNGRepresentation(@"Your UIImage Here");
+[pasteboard setData:imgData forPasteboardType:[UIPasteboardTypeListImage objectAtIndex:0]];
