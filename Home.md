@@ -13,6 +13,8 @@ iPhone 4&5 portrait: 320 x 216, Landscape: 480 x 162	iPad portrait: 768 x 264, L
 
 # copy image into pasteboard
 1. remote download
+
+
 NSData *data = [NSData dataWithContentsOfURL:[NSURL URLWithString:@"http://warp.povusers.org/images/test.png"]];
 UIPasteboard *pasteBoard=[UIPasteboard generalPasteboard];
 [pasteBoard setData:data forPasteboardType:@"public.png"];
@@ -21,3 +23,6 @@ UIPasteboard *pasteBoard=[UIPasteboard generalPasteboard];
 UIPasteboard *pasteboard = [UIPasteboard generalPasteboard];
 NSData *imgData = UIImagePNGRepresentation(@"Your UIImage Here");
 [pasteboard setData:imgData forPasteboardType:[UIPasteboardTypeListImage objectAtIndex:0]];
+
+Good reference URL# 
+http://www.tutorialspoint.com/ios/ios_ui_elements.htm
