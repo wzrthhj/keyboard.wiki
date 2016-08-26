@@ -24,5 +24,8 @@ UIPasteboard *pasteboard = [UIPasteboard generalPasteboard];
 NSData *imgData = UIImagePNGRepresentation(@"Your UIImage Here");
 [pasteboard setData:imgData forPasteboardType:[UIPasteboardTypeListImage objectAtIndex:0]];
 
-Good reference URL# 
+# Good reference URL 
+1.iOS ui elements tutorial
 http://www.tutorialspoint.com/ios/ios_ui_elements.htm
+2.iOS design pattern
+https://www.raywenderlich.com/46988/ios-design-patterns
