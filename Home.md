@@ -29,3 +29,5 @@ NSData *imgData = UIImagePNGRepresentation(@"Your UIImage Here");
 http://www.tutorialspoint.com/ios/ios_ui_elements.htm
 2.iOS design pattern
 https://www.raywenderlich.com/46988/ios-design-patterns
+3.visual format language for auto layout
+http://commandshift.co.uk/blog/2013/01/31/visual-format-language-for-autolayout/
