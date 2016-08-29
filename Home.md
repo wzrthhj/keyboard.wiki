@@ -27,7 +27,12 @@ NSData *imgData = UIImagePNGRepresentation(@"Your UIImage Here");
 # Good reference URL 
 1.iOS ui elements tutorial
 http://www.tutorialspoint.com/ios/ios_ui_elements.htm
+
 2.iOS design pattern
 https://www.raywenderlich.com/46988/ios-design-patterns
+
 3.visual format language for auto layout
 http://commandshift.co.uk/blog/2013/01/31/visual-format-language-for-autolayout/
+
+4. custom UICollectionView programmatically with swift 
+https://randexdev.com/2014/07/uicollectionview/
