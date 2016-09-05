@@ -32,6 +32,8 @@ https://www.raywenderlich.com/46988/ios-design-patterns
 
 3.visual format language for auto layout
 http://commandshift.co.uk/blog/2013/01/31/visual-format-language-for-autolayout/
+Auto Layout Visual Format Language Tutorial
+https://www.raywenderlich.com/110393/auto-layout-visual-format-language-tutorial
 
 4. custom UICollectionView programmatically with swift 
 https://randexdev.com/2014/07/uicollectionview/
