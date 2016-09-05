@@ -14,7 +14,6 @@ iPhone 4&5 portrait: 320 x 216, Landscape: 480 x 162	iPad portrait: 768 x 264, L
 # copy image into pasteboard
 1. remote download
 
-
 NSData *data = [NSData dataWithContentsOfURL:[NSURL URLWithString:@"http://warp.povusers.org/images/test.png"]];
 UIPasteboard *pasteBoard=[UIPasteboard generalPasteboard];
 [pasteBoard setData:data forPasteboardType:@"public.png"];
@@ -36,3 +35,6 @@ http://commandshift.co.uk/blog/2013/01/31/visual-format-language-for-autolayout/
 
 4. custom UICollectionView programmatically with swift 
 https://randexdev.com/2014/07/uicollectionview/
+
+5. Swift: Selector syntax sugar
+https://medium.com/swift-programming/swift-selector-syntax-sugar-81c8a8b10df3#.emcm8gtkv
